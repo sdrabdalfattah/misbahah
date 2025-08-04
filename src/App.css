@@ -1,0 +1,82 @@
+
+body {
+
+width: 100%;
+
+}
+
+
+
+
+
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+
+
+
+
+.primary_counter{
+cursor: pointer;
+border-radius: 50%;
+font-family: monospace;
+font-weight: 1000;
+background-color: transparent;
+border: 3px solid rgb(84, 28, 161);
+font-size: 60px;
+height: 160px;
+outline: 6px solid;
+width: 160px;
+transition: 0.3s;
+margin-top: 180px;
+}
+
+.primary_counter:hover{
+  outline-offset: 20px;
+  outline: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+ transform: scale(1.08);
+box-shadow: 0px 0px 20px 20px rgba(0, 0, 0, 0.13);
+}
+
+.primary_counter:active {
+ transform: scale(0.8);
+background: "rgba(255, 255, 255, 0.1)"
+}
+
+
+.setO_counter{
+cursor: pointer;
+border-radius: 50px;
+border: none;
+font-size: 18px;
+padding: 15px 10px;
+background-color: rgba(255, 0, 0, 0.719);
+border: 1px solid rgba(255, 255, 255, 0.2);
+  font-weight: 900;
+flex-shrink: 0;
+transition: 0.3s;
+}
+
+.setO_counter:hover{
+  background-color: rgb(255, 86, 86);
+ transform: scale(1.08);
+}
+
+.count_bar p {
+  background-color: rgb(167, 167, 167);
+  transition: 0.3;
+  padding: 5px 10px;
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0px 5px;
+  border-radius: 20px;
+}
